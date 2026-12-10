@@ -18,11 +18,11 @@ from datetime import date
 # -----------------------------
 st.set_page_config(
     page_title="FIN 330 | Stock & Portfolio Dashboard",
-    page_icon="📈",
+    page_icon=None,
     layout="wide"
 )
 
-st.title("📈 FIN 330 | Stock & Portfolio Analytics")
+st.title("FIN 330 | Stock & Portfolio Analytics")
 st.caption("Stock trend analysis, technical indicators, and portfolio performance")
 
 TRADING_DAYS = 252
